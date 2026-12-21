@@ -1,4 +1,3 @@
-
 {
   "username": "TejaNaik15",
   "name": "TEJA",
@@ -6,179 +5,27 @@
   "location": "Hyderabad, India",
   "photo": "profile/photo.jpg",
   "crop": null,
-
   "about": [
-    {
-      "message": "building full-stack applications using React, Node.js and Express",
-      "date": "2026"
-    },
-    {
-      "message": "integrating OpenAI and Groq APIs into real-world applications",
-      "date": "2026"
-    },
-    {
-      "message": "developed Livevote, a real-time polling application using Socket.io",
-      "date": "2026"
-    },
-    {
-      "message": "strengthening problem-solving skills through JavaScript DSA",
-      "date": "2026"
-    }
+    { "message": "build full stack apps with AI APIs", "date": "today" },
+    { "message": "sharpen TypeScript and Next.js", "date": "this week" },
+    { "message": "ship Realtime-Poll-Cast, live polls over WebSocket", "date": "Oct 2026" },
+    { "message": "start building in public on GitHub", "date": "2023" }
   ],
-
-  "stack": [
-    "JavaScript",
-    "TypeScript",
-    "Python",
-    "SQL",
-    "HTML5",
-    "CSS3",
-    "React.js",
-    "Node.js",
-    "Express.js",
-    "Tailwind CSS",
-    "MongoDB",
-    "MySQL",
-    "Firebase",
-    "Firestore",
-    "OpenAI API",
-    "Groq API",
-    "JWT Authentication",
-    "OAuth",
-    "Socket.io",
-    "Stripe",
-    "React Query",
-    "Chart.js"
-  ],
-
+  "stack": ["HTML5","CSS","JavaScript","TypeScript","React","Next.js","Node.js","Express","MongoDB","MySQL","PostgreSQL","Python","Tailwind CSS","Firebase","Docker","TensorFlow"],
   "projects": [
-    {
-      "name": "AI Content Generator",
-      "link": "https://github.com/TejaNaik15/AI-Content-Generator",
-      "description": "Full-stack GenAI blog platform with AI content generation, JWT authentication, Stripe payments, credit management and content history.",
-      "language": "JavaScript",
-      "tags": [
-        "React.js",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "OpenAI API",
-        "Stripe",
-        "JWT"
-      ]
-    },
-    {
-      "name": "Expense Tracker",
-      "link": "",
-      "description": "Financial analytics application with secure authentication, category-based expense tracking and real-time financial insights.",
-      "language": "JavaScript",
-      "tags": [
-        "React.js",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Chart.js",
-        "React Query"
-      ]
-    },
-    {
-      "name": "AI Developer Assistant",
-      "link": "",
-      "description": "AI-powered debugging and technical Q&A assistant with Google OAuth, email authentication, Firestore persistence and model fallback logic.",
-      "language": "JavaScript",
-      "tags": [
-        "React.js",
-        "Firebase",
-        "Groq API",
-        "Tailwind CSS",
-        "Google OAuth"
-      ]
-    },
-    {
-      "name": "Livevote",
-      "link": "https://github.com/TejaNaik15/Realtime-Poll-Cast",
-      "description": "Real-time polling platform where users create polls, cast votes and watch dynamically updated results through bidirectional Socket.io communication.",
-      "language": "JavaScript",
-      "tags": [
-        "React.js",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Socket.io"
-      ]
-    }
+    { "name": "Brain-Tumor-Detection", "link": "https://github.com/TejaNaik15/Brain-Tumor-Detection", "description": "CNN that detects brain tumors in scans, with a Tkinter GUI.", "language": "Python", "tags": ["CNN","Tkinter"] },
+    { "name": "resume-analyzer-ai", "link": "https://github.com/TejaNaik15/resume-analyzer-ai", "description": "Scores resumes with AI and suggests improvements.", "language": "JavaScript", "tags": ["React Router","Puter.js"] },
+    { "name": "AI-Content-Generator", "link": "https://github.com/TejaNaik15/AI-Content-Generator", "description": "NovaGen AI writes articles, blogs and social posts with LLMs.", "language": "JavaScript", "tags": ["Gemini","Groq"] },
+    { "name": "Realtime-Poll-Cast", "link": "https://github.com/TejaNaik15/Realtime-Poll-Cast", "description": "Create polls, vote, and watch results update live.", "language": "JavaScript", "tags": ["WebSocket","Full stack"] }
   ],
-
-  "certifications": [
-    "Data Structures & Algorithms in JavaScript - GeeksforGeeks",
-    "Full Stack Web Development and AI Tools - Udemy",
-    "C++ SkillUp Certification - GeeksforGeeks",
-    "Python 101 for Data Science - IBM"
-  ],
-
   "links": [
-    {
-      "label": "GitHub",
-      "url": "https://github.com/TejaNaik15"
-    },
-    {
-      "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/teja-naik-0b3021282/"
-    },
-    {
-      "label": "Portfolio",
-      "url": ""
-    },
-    {
-      "label": "Email",
-      "url": "mailto:tinkuteja740@gmail.com"
-    }
+    { "label": "Instagram", "url": "https://www.instagram.com/eren_yeager9_/" },
+    { "label": "GitHub", "url": "https://github.com/TejaNaik15" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/teja-naik-0b3021282/" },
+    { "label": "Email", "url": "mailto:tinkuteja740@gmail.com" }
   ],
-
   "colors": {
-    "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "dim": "#7A5E5A",
-      "levels": [
-        "#F1E2DD",
-        "#F7C6BF",
-        "#F08A80",
-        "#E1141A",
-        "#9A0B10"
-      ],
-      "face": [
-        "#F9D5CF",
-        "#F4ACA3",
-        "#F08A80",
-        "#E84A47",
-        "#E1141A",
-        "#9A0B10",
-        "#4C0508"
-      ]
-    },
-    "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "dim": "#A98F8B",
-      "levels": [
-        "#24100F",
-        "#5A0D12",
-        "#9A1218",
-        "#E1141A",
-        "#FF5A5E"
-      ],
-      "face": [
-        "#3A0C0F",
-        "#5A0D12",
-        "#9A1218",
-        "#E1141A",
-        "#FF5A5E",
-        "#FF9C9E",
-        "#FFE0DF"
-      ]
-    }
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "dim": "#7A5E5A", "levels": ["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"], "face": ["#F9D5CF","#F4ACA3","#F08A80","#E84A47","#E1141A","#9A0B10","#4C0508"] },
+    "dark":  { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "dim": "#A98F8B", "levels": ["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"], "face": ["#3A0C0F","#5A0D12","#9A1218","#E1141A","#FF5A5E","#FF9C9E","#FFE0DF"] }
   }
 }
