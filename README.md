@@ -1,5 +1,5 @@
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="TEJA, Full stack developer who builds React, Node.js and AI apps, Hyderabad, India"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="TEJA, Full Stack Developer | GenAI Developer, Hyderabad, India"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build full stack apps with AI APIs (today); sharpen TypeScript and Next.js (this week); ship Realtime-Poll-Cast, live polls over WebSocket (Oct 2026); start building in public on GitHub (2023)"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: HTML5, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, PostgreSQL, Python, Tailwind CSS, Firebase, Docker, TensorFlow"></picture>
 </p>
