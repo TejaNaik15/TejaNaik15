@@ -1,218 +1,28 @@
----
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=120&section=header&text=Welcome%20to%20my%20GitHub!&fontSize=40&fontAlign=50&fontAlignY=40&fontColor=ffffff&desc=Full%20Stack%20Developer%20|%20React%20|%20Node.js&descAlign=50&descAlignY=60&animation=fadeIn"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="TEJA, Full stack developer who builds React, Node.js and AI apps, Hyderabad, India"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: build full stack apps with AI APIs (today); sharpen TypeScript and Next.js (this week); ship Realtime-Poll-Cast, live polls over WebSocket (Oct 2026); start building in public on GitHub (2023)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: HTML5, CSS, JavaScript, TypeScript, React, Next.js, Node.js, Express, MongoDB, MySQL, PostgreSQL, Python, Tailwind CSS, Firebase, Docker, TensorFlow"></picture>
 </p>
-
-<div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF00&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hey%2C+I'm+Teja+%F0%9F%91%8B;Full+Stack+Developer;)](https://git.io/typing-svg)
-  
-</div>
-
-## 🚀 About Me
-
-- 💻 **Full Stack Developer** with expertise in **React.js**, **Node.js**, **Express**, and **MongoDB** <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- 🎯 Passionate about creating **scalable**, **performant**, and **user-centric** web applications
-- 🌐 Specialist in **responsive design**, **accessibility**, and **modern web standards** 
-- 🔧 Experience with **TypeScript**, **Next.js**, **Tailwind CSS**, and **RESTful APIs**
-- 🤖 Integrating **AI/ML solutions** and **third-party APIs** (OpenAI, Firebase, GitHub) into web applications
-- 📬 Open to collaborations and exciting opportunities
-
-<div align="center">
-  
-  📧 **Contact**: [tinkuteja740@gmail.com](mailto:tinkuteja740@gmail.com) | 🌍 **Portfolio**: [tejanaik.dev](teja-portfolio-yrei.vercel.app/)
-  
-</div>
-
----
-
-<div align="center">
-  <h1>💻 Tech Stack & Tools</h1>
-</div>
-
-&nbsp;
-<table align="center">
-  <tr>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=html" width="65" height="65" alt="HTML5" />
-      <br>HTML5
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=css" width="65" height="65" alt="CSS3" />
-      <br>CSS3
-    </td>
-    <td align="center" width="116">
-      <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="65" height="65" />
-      <br>JavaScript
-    </td>
-    <td align="center" width="116">
-      <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="65" height="65" />
-      <br>TypeScript
-    </td>
-    <td align="center" width="116">
-      <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="65" height="65" />
-      <br>React
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=nextjs" width="65" height="65" alt="Next.js" />
-      <br>Next.js
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="65" height="65" alt="Node.js" />
-      <br>Node.js
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=express" width="65" height="65" alt="Express" />
-      <br>Express
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=mongodb" width="65" height="65" alt="MongoDB" />
-      <br>MongoDB
-    </td>
-    <td align="center" width="116">
-      <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="65" height="65" />
-      <br>MySQL
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=firebase" width="65" height="65" alt="Firebase" />
-      <br>Firebase
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=python" width="65" height="65" alt="Python" />
-      <br>Python
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=git" width="65" height="65" alt="Git" />
-      <br>Git
-    </td>
-    <td align="center" width="116">
-      <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="GitHub" width="65" height="65" />
-      <br>GitHub
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=vscode" width="65" height="65" alt="VS Code" />
-      <br>VS Code
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=tailwind" width="65" height="65" alt="Tailwind CSS" />
-      <br>Tailwind CSS
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=postman" width="65" height="65" alt="Postman" />
-      <br>Postman
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=docker" width="65" height="65" alt="Docker" />
-      <br>Docker
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=postgres" width="65" height="65" alt="PostgreSQL" />
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=bootstrap" width="65" height="65" alt="Bootstrap" />
-      <br>Bootstrap
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=c" width="65" height="65" alt="C" />
-      <br>C
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=cpp" width="65" height="65" alt="C++" />
-      <br>C++
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=tensorflow" width="65" height="65" alt="TensorFlow" />
-      <br>TensorFlow
-    </td>
-    <td align="center" width="116">
-      <img src="https://skillicons.dev/icons?i=ai" width="65" height="65" alt="AI/ML" />
-      <br>AI/ML
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 GitHub Stats
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=TejaNaik15&theme=chartreuse-dark&hide_border=true&fire=EB5454)](https://git.io/streak-stats)
-
-[![TejaNaik15's GitHub stats](https://readmestats.999857.xyz/api?username=TejaNaik15&show_icons=true&theme=chartreuse-dark&border_radius=2)](https://readmestats.999857.xyz/api?username=TejaNaik15&show_icons=true&theme=chartreuse-dark&border_radius=2)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TejaNaik15&show_icons=true&theme=chartreuse-dark&layout=compact&border_radius=0.26&langs_count=10000000&size_weight=0.26&count_weight=0.26)](https://github-readme-stats.vercel.app/api/top-langs/?username=TejaNaik15&show_icons=true&theme=chartreuse-dark&layout=compact&border_radius=0.26&langs_count=10000000&size_weight=0.3&count_weight=0.26)
-
-<div>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TejaNaik15&theme=github-dark-dimmed&hide_border=true&bg_color=0d1117&color=7FD957&line=7FD957&point=7FD957" />
-      <source media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=TejaNaik15&theme=github-dark-dimmed&hide_border=true&bg_color=0d1117&color=7FD957&line=7FD957&point=7FD957" />
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TejaNaik15&theme=github-dark-dimmed&hide_border=true&bg_color=0d1117&color=7FD957&line=7FD957&point=7FD957" alt="TejaNaik15's contribution graph" />
-    </picture>
-</div>
-
----
-
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif" width="90px"/>
-  Let's Connect & Collaborate!
-</h1>
 <p align="center">
-  <a href="https://www.linkedin.com/in/teja-naik-0b3021282/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Teja%20Naik-0A66C2?logo=linkedin&logoColor=white"></a>
-  &nbsp;
-  <a href="https://www.instagram.com/eren_yeager9_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-@eren__yeager9__-E4405F?logo=instagram&logoColor=white"></a>
-  &nbsp;
-  
-  &nbsp;
-  <a href="mailto:tinkuteja740@gmail.com"><img src="https://img.shields.io/badge/Email-tinkuteja740@gmail.com-333333?logo=gmail&logoColor=white"></a>
-  &nbsp;
-  <a href="https://x.com/TEJA_NAIKK" target="_blank"><img src="https://img.shields.io/badge/Twitter-@TEJA__NAIKK-1DA1F2?logo=x&logoColor=white"></a>
-  &nbsp;
- 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="480 commits, 24 pull requests, 9 issues, 60 stars, 17 repos (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: JavaScript, TypeScript, Python, HTML, CSS (sample data)"></picture>
 </p>
-
----
-
-## 🎧 Currently Vibing To
-
-<div align="center">
-  <img src="https://spotify-recently-played-readme.vercel.app/api?user=yiaf2fzhgezc1sc5384i1u364&count=3&width=400"/>
-</div>
-
----
-
-<div align="center">
-  
-**Thanks for visiting my profile!** 
-
-If you find my work interesting, consider:
-- ⭐ **Starring** my repositories
-- 🤝 **Following** me for updates
-- 💬 **Reaching out** for collaboration opportunities
-
-</div>
-
-<div align="center">
-  <a href="https://buymeacoffee.com/tejanaik15" target="_blank">
-    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="180" height="50"/>
-  </a>
-</div>
-
----
-
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=TejaNaik15&color=7FD957&style=flat-square)
-  ![GitHub followers](https://img.shields.io/github/followers/TejaNaik15?style=flat-square&color=7FD957&labelColor=0d1117)
-  ![GitHub stars](https://img.shields.io/github/stars/TejaNaik15?style=flat-square&color=7FD957&labelColor=0d1117)
-  
-</div>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6&height=120&section=footer&animation=fadeIn"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="708 contributions, current streak 1 days, longest 14 days (sample data)"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
+<p align="center">
+<a href="https://github.com/TejaNaik15/Brain-Tumor-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="Brain-Tumor-Detection: CNN that detects brain tumors in scans, with a Tkinter GUI."></picture></a>
+<a href="https://github.com/TejaNaik15/resume-analyzer-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="resume-analyzer-ai: Scores resumes with AI and suggests improvements."></picture></a>
+<a href="https://github.com/TejaNaik15/AI-Content-Generator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="AI-Content-Generator: NovaGen AI writes articles, blogs and social posts with LLMs."></picture></a>
+<a href="https://github.com/TejaNaik15/Realtime-Poll-Cast"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Realtime-Poll-Cast: Create polls, vote, and watch results update live."></picture></a>
+</p>
+<p align="center">
+<a href="https://www.instagram.com/eren_yeager9_/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Instagram"></picture></a>
+<a href="https://github.com/TejaNaik15"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/teja-naik-0b3021282/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
+<a href="mailto:tinkuteja740@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email"></picture></a>
+</p>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: everything up-to-date"></picture>
 </p>
